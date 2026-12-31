@@ -58,7 +58,7 @@ ax = sns.barplot(education_cnt)
 print(ax.bar_label(ax.containers[0]))
 
 
-# # analyze salary
+## analyze salary
 # sns.histplot(
 #     data=df,
 #     x='Applicant_Income',
@@ -72,4 +72,10 @@ print(ax.bar_label(ax.containers[0]))
  
 
 # outliers - box plots
+sns.boxplot(
+    data=df,
+    x="Loan_Approved",
+    y="Applicant_Income"
+)
+
 
