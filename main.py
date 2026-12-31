@@ -69,4 +69,7 @@ print(ax.bar_label(ax.containers[0]))
 #     x='Coapplicant_Income',
 #     bins=20
 # )
+ 
+
+# outliers - box plots
 
