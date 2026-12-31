@@ -47,3 +47,26 @@ df[categorical_cols] = cat_imputer.fit_transform(df[categorical_cols])
 classes_count = df["Loan_Approved"].value_counts()
 plt.pie(classes_count, labels=["No", "Yes"], autopct="%1.1f%%")
 plt.title("is loan approved or not")
+
+#analyze categories
+# gender_cnt = df["Gender"].value_counts()
+# ax = sns.barplot(gender_cnt)
+# print(ax.bar_label(ax.containers[0]))
+
+education_cnt = df["Education_Level"].value_counts()
+ax = sns.barplot(education_cnt)
+print(ax.bar_label(ax.containers[0]))
+
+
+# # analyze salary
+# sns.histplot(
+#     data=df,
+#     x='Applicant_Income',
+#     bins=20
+# )
+# sns.histplot(
+#     data=df,
+#     x='Coapplicant_Income',
+#     bins=20
+# )
+
